@@ -1,4 +1,4 @@
-# Software Quality Assurance (SQA) Internship Portfolio
+# Software Quality Assurance (SQA)  Portfolio
 
 A practical QA engineering portfolio demonstrating manual test documentation, automated UI testing, and REST API validation.
 
